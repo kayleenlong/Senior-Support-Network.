@@ -1,0 +1,241 @@
+
+/* 
+   Senior Support Network
+   External stylesheet
+   This file controls the appearance and responsive layout.
+*/
+
+/* Universal selector keeps spacing predictable across the website. */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Element selectors establish the site's main typography and colors. */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7f6;
+    color: #263238;
+    line-height: 1.6;
+}
+
+/* Header creates a consistent identity across all pages. */
+header {
+    background-color: #174c4f;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 1rem;
+}
+
+/* Class selector is used to style the navigation separately from other lists. */
+.main-navigation {
+    margin-top: 20px;
+}
+
+.main-navigation ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.main-navigation a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px 12px;
+    display: inline-block;
+}
+
+.main-navigation a:hover,
+.main-navigation a:focus {
+    background-color: #ffffff;
+    color: #174c4f;
+    border-radius: 5px;
+}
+
+/* Main content is centered and limited for readability. */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: #174c4f;
+    margin-bottom: 15px;
+    font-size: 1.7rem;
+}
+
+h3 {
+    color: #174c4f;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+/* Class selector distinguishes the welcome area from other sections. */
+.welcome-section {
+    background-color: #e1eeeb;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* Service cards create a consistent visual layout. */
+.services-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #c8d9d5;
+}
+
+.service-card a {
+    color: #174c4f;
+    font-weight: bold;
+}
+
+/* Links are clearly visible and usable. */
+a {
+    color: #145b78;
+}
+
+a:hover,
+a:focus {
+    text-decoration: underline;
+}
+
+/* Lists have comfortable spacing. */
+main ul,
+main ol {
+    padding-left: 25px;
+    margin-bottom: 15px;
+}
+
+/* Tables remain readable and can scroll on narrow screens. */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background-color: #ffffff;
+}
+
+th,
+td {
+    border: 1px solid #9aadaa;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #174c4f;
+    color: #ffffff;
+}
+
+/* Forms use clear labels and comfortable controls. */
+form {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 10px;
+    border: 1px solid #c8d9d5;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 12px 0 5px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #687c7b;
+    border-radius: 5px;
+    font: inherit;
+}
+
+button {
+    background-color: #174c4f;
+    color: #ffffff;
+    border: 2px solid #174c4f;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover,
+button:focus {
+    background-color: #ffffff;
+    color: #174c4f;
+}
+
+/* Images scale down to fit their containers. */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Footer is consistent across all pages. */
+footer {
+    background-color: #174c4f;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 40px;
+}
+
+/* Mobile layout adjusts navigation, cards, and spacing for small screens. */
+@media screen and (max-width: 700px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .main-navigation ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .services-section {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 0 15px;
+    }
+
+    .welcome-section {
+        padding: 20px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+}
