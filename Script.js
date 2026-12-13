@@ -1,46 +1,21 @@
 
-/*
-   Senior Support Network
-   External JavaScript file
-   This function checks the volunteer form and displays a message.
-*/
+// Senior Support Network
+// This function handles the volunteer interest form.
 
-// Wait until the webpage has finished loading before accessing the form.
-document.addEventListener("DOMContentLoaded", function () {
+function handleVolunteerForm(event) {
+    event.preventDefault();
 
-    // Select the volunteer form and its confirmation message.
-    const volunteerForm = document.getElementById("volunteerForm");
     const formMessage = document.getElementById("formMessage");
 
-    // Only run this function on the page that contains the volunteer form.
-    if (volunteerForm) {
+    formMessage.textContent =
+        "Thank you for your interest in volunteering with Senior Support Network! Your form has been completed.";
 
-        // Listen for the visitor submitting the form.
-        volunteerForm.addEventListener("submit", function (event) {
+    event.target.reset();
+}
 
-            // Prevent the browser from refreshing the page.
-            event.preventDefault();
+// Find the volunteer form and connect the function.
+const volunteerForm = document.getElementById("volunteerForm");
 
-            // Check that the required form fields are valid.
-            if (volunteerForm.checkValidity()) {
-
-                // Display a confirmation without sending personal information.
-                formMessage.textContent =
-                    "Thank you for your interest! Your form demonstration was completed successfully.";
-
-                // Clear the form fields after submission.
-                volunteerForm.reset();
-
-            } else {
-
-                // Ask the visitor to complete any missing required fields.
-                formMessage.textContent =
-                    "Please complete all required fields before submitting.";
-
-                volunteerForm.reportValidity();
-            }
-
-        });
-    }
-
-});
+if (volunteerForm) {
+    volunteerForm.addEventListener("submit", handleVolunteerForm);
+}
